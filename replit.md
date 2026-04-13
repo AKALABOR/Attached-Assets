@@ -4,6 +4,13 @@
 
 pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
 
+## Project: Hygge System Website
+- **Description**: Ukrainian corporate website for Hygge System — a SAP Business One ERP integrator
+- **Artifact**: `artifacts/hygge-system` (react-vite, preview path `/`)
+- **Language**: Ukrainian
+- **Pages**: Home, SAP Business One, Services, Blog, Contacts, Consultation
+- **Stack**: React + Vite + Tailwind CSS + framer-motion + wouter routing + lucide-react
+
 ## Stack
 
 - **Monorepo tool**: pnpm workspaces

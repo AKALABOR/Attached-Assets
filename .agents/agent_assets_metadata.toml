@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "nt7KPEgOwKOem9jBibmJG"
+uri = "file://artifacts/hygge-system/public/hero-bg.png"
+type = "image"
+title = "Modern Kyiv business office"
+
+[[generated]]
+id = "I8VGd1NeAkDs8AbzSso6u"
+uri = "file://artifacts/hygge-system/public/erp-abstract.png"
+type = "image"
+title = "ERP abstract network"
+
+[[generated]]
+id = "v4mM8DP6oELooArcflA2R"
+uri = "file://artifacts/hygge-system/public/consulting.png"
+type = "image"
+title = "Professional consulting meeting"
