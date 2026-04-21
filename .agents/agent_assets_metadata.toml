@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "nt7KPEgOwKOem9jBibmJG"
@@ -18,3 +17,15 @@ id = "v4mM8DP6oELooArcflA2R"
 uri = "file://artifacts/hygge-system/public/consulting.png"
 type = "image"
 title = "Professional consulting meeting"
+
+[[outputs]]
+id = "oo9AHzwaUjPkz1OcyCcjS"
+uri = "file://wordpress-theme/hygge-system.zip"
+type = "unspecified"
+title = "Hygge System — WordPress тема (готова до встановлення)"
+
+[[outputs]]
+id = "PPruiSwk-aXvXZVsMMrqB"
+uri = "file://wordpress-theme/hygge-system/README.md"
+type = "text"
+title = "Інструкція з встановлення та налаштування"
